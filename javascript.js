@@ -1,9 +1,9 @@
 
 // ==UserScript==
 // @name         PandaPainter for Gartic Phone
-// @namespace    https://panda-painter.local/
+// @namespace    https://www.twitch.tv/amrou4/clips?range=all
 // @version      1.7.0
-// @description  Licensed PandaPainter + Locked Brush Resize Cursor + Background-Changer for Gartic Phone
+// @description  TeamPandaFromeAmrou
 // @author       Panda
 // @match        *://garticphone.com/*
 // @match        *://*.garticphone.com/*
