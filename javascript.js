@@ -1,15 +1,16 @@
-
 // ==UserScript==
-// @name         PandaPainter for Gartic Phone
-// @namespace    https://www.twitch.tv/amrou4/clips?range=all
-// @version      1.7.0
-// @description  TeamPandaFromeAmrou
-// @author       Panda
+// @name         PandaPainter Loader
+// @namespace    https://panda-painter.local/
+// @version      1.0.0
+// @description  يشغّل PandaPainter من مستودع GitHub
 // @match        *://garticphone.com/*
 // @match        *://*.garticphone.com/*
-// @grant        none
 // @run-at       document-start
+// @grant        none
+// @require      https://raw.githubusercontent.com/chefiloop2/javascript/main/javascript.js
 // ==/UserScript==
+
+// ما تحتاج كود هنا — الـ @require ينفّذ السكربت لحاله قبل سكربتات الصفحة
 
 (function () {
     'use strict';
